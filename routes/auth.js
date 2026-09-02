@@ -64,7 +64,7 @@ router.post('/login', (req, res) => {
             { expiresIn: '2h' }
         );
 
-        res.json({ mensaje: 'Login correcto', token });
+        res.json({ mensaje: 'Login correcto', token, nombre: usuario.nombre });
     });
 });
 module.exports = router;
